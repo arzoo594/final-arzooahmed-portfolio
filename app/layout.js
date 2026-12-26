@@ -8,6 +8,9 @@ export const metadata = {
   keywords: seo.keywords,
   authors: [{ name: person.name }],
   creator: person.name,
+  verification: {
+  google: "ebA3EBDhkPSSBiTBWxgmVFjJpMZm6j8b1Oy0Gn5zAgo",
+},
   robots: {
     index: true,
     follow: true,
@@ -45,6 +48,7 @@ export const metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
   },
 };
+
 
 const jsonLd = {
   "@context": "https://schema.org",
