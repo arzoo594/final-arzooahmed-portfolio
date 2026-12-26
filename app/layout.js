@@ -66,6 +66,7 @@ const jsonLd = {
       "@id": `${SITE_URL}/#person`,
       name: person.name,
       jobTitle: person.title,
+      image: person.image,
       url: SITE_URL,
       address: {
         "@type": "PostalAddress",

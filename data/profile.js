@@ -1,5 +1,5 @@
 
-// export const SITE_URL = "https://arzooahmed.com";
+
 export const SITE_URL = "https://arzooahmed.netlify.app";
 
 export const person = {
@@ -16,6 +16,7 @@ export const person = {
   bioExtended: `Currently pursuing my BSS Honours degree while deepening my expertise in MERN stack development. I approach engineering as both craft and curiosity — writing code that's clean, scalable, and worth maintaining. I'm actively looking for junior developer and internship opportunities where I can contribute, learn from experienced engineers, and grow.`,
   email: "arzooahmed0170609@gmail.com", // Replace with real email
   phone: "+8801706097788",    // WhatsApp
+  image: "https://i.ibb.co.com/Kp0b9rmF/1000010458.webp",
 };
 
 export const social = {
