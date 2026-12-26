@@ -1,5 +1,6 @@
 
-export const SITE_URL = "https://arzooahmed.com";
+// export const SITE_URL = "https://arzooahmed.com";
+export const SITE_URL = "https://arzooahmed.netlify.app";
 
 export const person = {
   name: "Arzoo Ahmed",
