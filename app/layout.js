@@ -40,13 +40,10 @@ export const metadata = {
     description: seo.description,
     images: ["/opengraph-image"],
   },
-  icons: {
-    icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
-    ],
-    apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
-  },
+ icons: {
+  icon: "/favicon.ico",
+  shortcut: "/favicon.ico",
+},
 };
 
 
@@ -70,7 +67,7 @@ const jsonLd = {
       url: SITE_URL,
       address: {
         "@type": "PostalAddress",
-        addressLocality: "Dhaka",
+        addressLocality: "Sherpur",
         addressCountry: "Bangladesh",
       },
       sameAs: [social.github, social.linkedin, social.facebook],

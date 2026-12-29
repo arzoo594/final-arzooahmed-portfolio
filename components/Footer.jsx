@@ -239,7 +239,8 @@ export default function Footer() {
               color: "var(--fg-faint)",
             }}
           >
-            MERN Stack Developer &amp; Full-Stack Engineer
+           Full-Stack Web Developer | MERN Stack
+
           </span>
         </div>
       </div>

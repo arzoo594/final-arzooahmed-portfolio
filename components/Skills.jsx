@@ -15,7 +15,7 @@ const allSkills = [
 const architecture = [
   {
     layer: "FULL-STACK",
-    items: ["JavaScript", "Git", "REST APIs"],
+    items: ["JavaScript", "Python", "Git", "REST API"],
     accent: "var(--accent-primary)",
     width: "100%",
   },
@@ -27,13 +27,13 @@ const architecture = [
   },
   {
     layer: "BACKEND",
-    items: ["Node.js", "Express.js", "MongoDB"],
+    items: ["Node.js", "Python", "FastAPI", "Django", "Express.js", "PostgreSQL", "MongoDB"],
     accent: "var(--accent-secondary)",
     width: "60%",
   },
   {
     layer: "TOOLS",
-    items: ["GitHub", "VS Code"],
+    items: ["Git", "GitHub","VS Code"],
     accent: "rgba(99,102,241,0.6)",
     width: "45%",
   },
@@ -229,10 +229,10 @@ export default function Skills() {
               className="skill-stat-grid"
             >
               {[
-                { label: "PRIMARY LANGUAGE", value: "JavaScript" },
-                { label: "MAIN FRAMEWORK", value: "React / Next.js" },
-                { label: "DATABASE", value: "MongoDB" },
-                { label: "STACK", value: "MERN" },
+                { label: "PRIMARY LANGUAGE", value: "JavaScript / Python" },
+                { label: "MAIN FRAMEWORK", value: "React / Next.js / FastAPI / Django" },
+                { label: "DATABASE", value: "PostgreSQL / MongoDB" },
+                { label: "STACK", value: "Full-Stack / MERN" },
               ].map((stat, i) => (
                 <motion.div
                   key={stat.label}

@@ -182,7 +182,7 @@ export default function Hero() {
                     textTransform: "uppercase",
                   }}
                 >
-                  MERN Stack Developer &amp; Full-Stack Engineer
+                  Full-Stack Web Developer | MERN Stack
                 </span>
               </div>
             </motion.div>
@@ -247,8 +247,8 @@ export default function Hero() {
               }}
             >
               {[
-                { icon: <MapPin size={10} />, text: "DHAKA, BANGLADESH" },
-                { text: "JAVASCRIPT / REACT / NEXT.JS" },
+                { icon: <MapPin size={10} />, text: "SHERPUR, BANGLADESH" },
+                { text: "JAVASCRIPT / Python / REACT / NEXT.JS / FastAPI / Django" },
                 { text: "FULL-STACK DEVELOPMENT" },
                 { text: "OPEN TO OPPORTUNITIES" },
               ].map(({ icon, text }) => (

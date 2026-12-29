@@ -7,12 +7,12 @@ export const person = {
   firstName: "Arzoo",
   lastName: "Ahmed",
   initials: "AA",
-  title: "MERN Stack Developer & Full-Stack Engineer",
-  titleShort: "MERN Stack Developer",
-  status: "Available for Full-Stack Developer Opportunities",
-  location: "Dhaka, Bangladesh",
-  locationShort: "Dhaka, BD",
-  bio: `I build modern web experiences with JavaScript, React, Next.js and full-stack technologies. My focus is on learning deliberately, building thoughtfully, and understanding the systems I work with — from UI to server to database.`,
+  title: "Full-Stack Web Developer | MERN Stack",
+  titleShort: "Full Stack Developer",
+  status: "I don't just develop programs, I build great web systems.",
+  location: "Sherpur, Bangladesh",
+  locationShort: "Sherpur, BD",
+  bio: `I build modern web experiences with JavaScript, Python, React, Next.js, FastAPI, Django and full-stack technologies. My focus is on learning deliberately, building thoughtfully, and understanding the systems I work with — from UI to server to database.`,
   bioExtended: `Currently pursuing my BSS Honours degree while deepening my expertise in MERN stack development. I approach engineering as both craft and curiosity — writing code that's clean, scalable, and worth maintaining. I'm actively looking for junior developer and internship opportunities where I can contribute, learn from experienced engineers, and grow.`,
   email: "arzooahmed0170609@gmail.com", // Replace with real email
   phone: "+8801706097788",    // WhatsApp
@@ -37,16 +37,63 @@ export const education = [
     status: "In Progress",
     description: "Currently pursuing BSS Honours with a parallel focus on full-stack web development and software engineering.",
   },
+  {
+  id: "dev-02",
+  degree: "MERN-Stack Web Development",
+  field: "MERN Stack Development",
+  institution: "Programming Hero",
+  location: "Online",
+  period: "Completed",
+  status: "Completed",
+  description:
+    "Completed MERN-Stack Web Development training through Programming Hero, gaining hands-on experience with HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, and REST API development.",
+},
+{
+  id: "dev-03",
+  degree: "Advanced Full-Stack Development",
+  field: "Full Stack Development & Engineering",
+  institution: "Online Bootcamp & Self-Learning",
+  location: "Online",
+  period: "6 Months",
+  status: "Completed",
+  description:
+ "Further strengthened full-stack development skills through an online bootcamp and independent learning, with a strong focus on backend engineering, REST API development, server-side architecture, authentication, and database management. Expanded technical knowledge into Python, FastAPI, and modern backend technologies while exploring Artificial Intelligence (AI), Large Language Models (LLMs), and AI-powered application development."
+},
 ];
 
 export const experience = [
   {
-    id: "exp-01",
+  id: "exp-01",
+  role: "Junior Full-Stack Developer",
+  company: "Appetiser",
+  location: "Melbourne, Richmond",
+  period: "[14 May 2026] - Present",
+  // period: "[14 May 2026] - 25 November 2026",
+  type: "Full-time",
+  description:
+    "Secured a full-time opportunity as a Junior Full-Stack Developer at Appetiser through the Programming Hero learning journey. Working towards building modern web applications and developing practical full-stack engineering skills in a professional environment.",
+  responsibilities: [
+    "Develop and maintain modern web applications",
+    "Build responsive and user-friendly frontend interfaces",
+    "Work on backend development and REST API integration",
+    "Collaborate on application features and improvements",
+    "Apply full-stack development principles to real-world projects",
+  ],
+  technologies: [
+    "JavaScript",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+  ],
+},
+  {
+    id: "exp-02",
     role: "Web-Developer",
     company: "Garden-Sciece",
     location: "Sherpur",
-    period: "7 June 2026 - Present",
-    type: "Part-time",
+    period: "7 November 2026 - Present",
+    type: "Part-Time",
     description: "As a Web Developer at Garden Science, I develop and maintain responsive, user-friendly web solutions using modern web development practices.",
    responsibilities: [
   "Develop and maintain responsive web interfaces",
@@ -63,6 +110,7 @@ export const skills = {
     { id: "html", label: "HTML", category: "foundation" },
     { id: "css", label: "CSS", category: "foundation" },
     { id: "javascript", label: "JavaScript", category: "language" },
+    { id: "python", label: "Python", category: "language" },
     { id: "WordPress", label: "WordPress", category: "CMS" },
   ],
   frontend: [
@@ -73,8 +121,14 @@ export const skills = {
   ],
   backend: [
     { id: "nodejs", label: "Node.js", category: "backend" },
-    { id: "express", label: "Express.js", category: "backend" },
+     { id: "express", label: "Express.js", category: "backend" },
+    { id: "python", label: "Python", category: "backend" },
+   
+   { id: "fastapi", label: "FastAPI", category: "backend" },
+    { id: "django", label: "Django", category: "backend" },
+      { id: "postgreSQL", label: "PostgreSQL", category: "backend" },
     { id: "mongodb", label: "MongoDB", category: "backend" },
+  
     { id: "WordPress", label: "WordPress", category: "CMS" },
   ],
   tools: [
@@ -92,7 +146,7 @@ export const projects = [
     title: "Delivery Platform",
     category: "Full-Stack Web Application",
     description: "ZapShift is a fast and reliable platform for smart logistics, seamless deliveries, and efficient shifting solutions.",
-    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    technologies: ["Next.js", "Python", "fastAPI", "PostgreSQL"],
     liveUrl: "https://zap-shift-byakio.web.app/",
     githubUrl: "https://github.com/arzoo594/zapShipt-client-final",
     caseStudyUrl: null,
@@ -131,18 +185,19 @@ export const projects = [
 ];
 
 export const seo = {
-  title: "Arzoo Ahmed | MERN Stack Developer & Full-Stack Engineer",
+  title: "Arzoo Ahmed | Full-Stack Web Developer | MERN Stack",
   description:
-    "Arzoo Ahmed is a MERN Stack Developer and Full-Stack Engineer based in Dhaka, Bangladesh. Building modern web applications with JavaScript, React, Next.js, Node.js and MongoDB.",
+    "Arzoo Ahmed is a Full Stack Developer and MERN-Stack  based in Sherpur, Bangladesh. Building modern web applications with JavaScript, Python, React, Next.js, FastAPI, Django Node.js, PostgreSQL and MongoDB.",
   keywords: [
     "Arzoo Ahmed",
+     "Full-Stack Developer",
     "MERN Stack Developer",
     "Full-Stack Engineer",
     "JavaScript Developer",
     "React Developer",
     "Next.js Developer",
     "Web Developer Bangladesh",
-    "Dhaka Developer",
+    "Sherpur Developer",
     "Junior Developer",
   ],
   ogImage: `${SITE_URL}/opengraph-image`,

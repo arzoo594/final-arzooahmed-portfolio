@@ -210,7 +210,7 @@ export default function Education() {
               {[
                 { label: "Study Mode", value: "On-Campus" },
                 { label: "Parallel Focus", value: "Software Engineering" },
-                { label: "Specialisation", value: "MERN Stack" },
+                { label: "Specialisation", value: "Full Stack / MERN Stack" },
               ].map((item) => (
                 <div
                   key={item.label}
