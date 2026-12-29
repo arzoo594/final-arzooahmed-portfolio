@@ -90,7 +90,7 @@ export const experience = [
   {
     id: "exp-02",
     role: "Web-Developer",
-    company: "Garden-Sciece",
+    company: "Garden-Science",
     location: "Sherpur",
     period: "7 November 2026 - Present",
     type: "Part-Time",
@@ -186,10 +186,12 @@ export const projects = [
 
 export const seo = {
   title: "Arzoo Ahmed | Full-Stack Web Developer | MERN Stack",
-  description:
-    "Arzoo Ahmed is a Full Stack Developer and MERN-Stack  based in Sherpur, Bangladesh. Building modern web applications with JavaScript, Python, React, Next.js, FastAPI, Django Node.js, PostgreSQL and MongoDB.",
+ description:
+  "Arzoo Ahmed is a Full-Stack Web Developer from Sherpur, Bangladesh, specializing in JavaScript, React, Next.js, Node.js, MongoDB, Python, and modern web application development.",
   keywords: [
     "Arzoo Ahmed",
+     "আরজু আহমেদ",
+  "আরজু আহমেদ ডেভেলপার",
      "Full-Stack Developer",
     "MERN Stack Developer",
     "Developer Arzoo Ahmed",
@@ -202,6 +204,7 @@ export const seo = {
     "Nalitabari Developer",
     "Sitpara Developer",
     "Junior Developer",
+      "বাংলাদেশী ওয়েব ডেভেলপার",
   ],
   ogImage: `${SITE_URL}/opengraph-image`,
   twitterHandle: null,
